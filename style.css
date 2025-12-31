@@ -1,0 +1,38 @@
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(131, 170, 170);
+}
+.border {
+  width: 60%;
+  height: 450px;
+  border: 1px solid black;
+  border-top-left-radius: 25%;
+  border-top-right-radius: 25%;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(pink, red, yellow, green);
+}
+button {
+  width: 100%;
+  height: 100%;
+}
+.top {
+  margin-top: auto;
+  height: 20%;
+}
+.lowerSection {
+  height: 45%;
+  display: flex;
+  gap: 10px;
+}
+.lowerSection > div {
+  border: 3px solid rgb(206, 124, 18);
+  border-radius: 10px;
+  width: 5%;
+}
